@@ -32,7 +32,7 @@ body {
   align-self: center;
   background-color: wheat;
   border-radius: 5%;
-  height: 600px;
+  height: 700px;
   width: 600px;
   margin: 1;
   border: 3px solid dimgray;
@@ -41,12 +41,15 @@ body {
 .text {
   text-align: justify;
   display: flex;
-  font-weight: lighter;
+  font-weight: bold;
   justify-self: center;
   font-size: x-large;
-  font-family: "Creepster", system-ui;
-  font-weight: 400;
+  font-family: "Saira Stencil", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
   font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
 }
 .logo1 {
   display: flex;
